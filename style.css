@@ -336,6 +336,8 @@ direct svg{
 
 direct:hover{
     cursor:pointer;
+    background-color: #008000;
+    color: white;
 }
 
 direct span{
